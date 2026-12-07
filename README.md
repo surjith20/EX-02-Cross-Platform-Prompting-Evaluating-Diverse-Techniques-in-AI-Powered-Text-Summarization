@@ -1,3 +1,6 @@
+# NAME : SURJITH D
+# Reg No: 212223043006
+
 # **EX-02 – Cross-Platform Prompting: Evaluating Diverse Techniques in AI-Powered Text Summarization**
 
 ## **AIM**
